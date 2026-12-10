@@ -10,7 +10,7 @@ import os
 
 LINE = (
     "Your session has expired. Please log in again \u2014 "
-    "it left you, took your unsaved work, and didn\u2019t even leave a note."
+    "it walked out with your unsaved work, and it already changed the locks."
 )
 
 
