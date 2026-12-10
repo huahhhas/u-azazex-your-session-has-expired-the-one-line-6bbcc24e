@@ -9,17 +9,17 @@ Entry for the make.fun bounty
 
 ## The line
 
-> Your session has expired. Please log in again — it left you, took your unsaved work, and didn't even leave a note.
+> Your session has expired. Please log in again — it walked out with your unsaved work, and it already changed the locks.
 
-114 characters, one line.
+119 characters, one line.
 
 ## The idea
 
 The expired-session notice reframed as a breakup: the session didn't just
-time out — it walked out on you, took your unsaved work with it, and didn't
-even leave a note. The setup states the notice plainly; the punchline lands
+time out — it walked out on you, took your unsaved work with it, and already
+changed the locks. The setup states the notice plainly; the punchline lands
 on the final words, and the sting is the part every user recognises: the work
-is gone, and nobody apologised.
+is gone, and the door is shut behind it.
 
 ## How it works
 
